@@ -1,77 +1,22 @@
-Proyecto Data Analytics – Coderhouse
+# RetailPro | Proyecto de Data Analytics
 
-📌 Descripción del proyecto
+## Objetivo
+Analizar ventas, productos, clientes y canales para identificar oportunidades de ingresos y proteger el margen bruto estimado.
 
-Este repositorio contiene los trabajos realizados durante mi formación en Data Analytics en Coderhouse.
+## Herramientas
+SQL Server y SSMS (base Ventas_Tech_DB), Excel, Power BI Desktop, Power Query (M), DAX y GitHub.
 
-El objetivo es aprender a organizar, consultar, limpiar y analizar datos de ventas de una empresa de tecnología, utilizando herramientas como SQL Server y Power BI.
+## Ejecución de SQL
+1. Abrir SSMS y conectarse a una instancia de SQL Server de práctica.
+2. Localizar el script de creación de Ventas_Tech_DB en el repositorio. Revisar las instrucciones DROP antes de ejecutarlo: pueden borrar objetos existentes. Usar una base de práctica.
+3. Ejecutar primero la creación y carga de datos. Verificar tablas y conteos.
+4. Ejecutar las consultas de los módulos 4 y 5 sobre Ventas_Tech_DB, en el orden indicado por sus encabezados.
 
-🗄️ Base de datos: Ventas_Tech_DB
+## Power BI
+El ETL del módulo 6 utiliza un Excel provisto por el profesor, distinto de la muestra SQL. El modelo del módulo 8 incorpora calendario, relaciones y medidas DAX. Los resultados de ambas fuentes no deben mezclarse.
 
-En este proyecto trabajo con una base de datos llamada Ventas_Tech_DB, que contiene información sobre clientes, productos, categorías y ventas.
+## Calidad y limitaciones
+Los costos faltantes se conservan como desconocidos; el margen estimado se calcula sobre ventas con costo conocido. Las comparaciones temporales requieren períodos equivalentes.
 
-Esta información permite realizar consultas para conocer el comportamiento de las ventas y obtener datos útiles para la toma de decisiones.
-
-📚 Trabajos realizados
-
-Módulo 3 – Creación de la base de datos
-
-Creación de la base de datos Ventas_Tech_DB en SQL Server.
-
-Creación de tablas y definición de relaciones.
-
-Carga de datos iniciales.
-
-Archivo: ventas_tech_db.sql
-
-Módulo 4 – Consultas de negocio
-
-Consultas SQL para analizar información de ventas.
-
-Uso de filtros, agrupaciones y funciones de agregación.
-
-Obtención de resultados para responder preguntas de negocio.
-
-Archivo: m4_consultas_negocio.sql
-
-Módulo 5 – Consultas con JOIN
-
-Uso de INNER JOIN para combinar información de distintas tablas.
-
-Uso de LEFT JOIN para identificar clientes y productos sin ventas.
-
-Uso de UNION ALL para combinar resultados.
-
-Preparación de información para futuros análisis en Power BI.
-
-Archivo: m5_consultas_joins.sql
-
-▶️ Cómo ejecutar los archivos SQL
-
-Abrir SQL Server Management Studio (SSMS).
-
-Conectarse a una instancia de SQL Server.
-
-Abrir y ejecutar primero ventas_tech_db.sql para crear la base de datos y sus tablas.
-
-Ejecutar m4_consultas_negocio.sql para consultar los datos de negocio.
-
-Ejecutar m5_consultas_joins.sql para realizar las consultas con JOIN y UNION ALL.
-
-Importante: los scripts deben ejecutarse en ese orden, ya que las consultas de los módulos 4 y 5 utilizan la base de datos creada en el módulo 3.
-
-🛠️ Herramientas utilizadas
-
-SQL Server
-
-SQL Server Management Studio (SSMS)
-
-Power BI
-
-Power Query
-
-GitHub
-
-🎯 Objetivo de aprendizaje
-
-Desarrollar habilidades de análisis de datos, desde la creación y limpieza de bases de datos hasta la elaboración de consultas y futuros dashboards que ayuden a tomar decisiones.
+## Uso de IA
+ChatGPT se utilizó como apoyo para revisar código, documentar y proponer interpretaciones. Las sugerencias requieren revisión y validación contra la fuente.
